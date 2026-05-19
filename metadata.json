@@ -1,0 +1,10 @@
+{
+  "slug": "astro-portfolio-cactus",
+  "name": "Astro Portfolio (Cactus)",
+  "description": "Portfolio + blog hybrid based on the MIT-licensed Cactus theme by chrismwilliams.",
+  "framework": "astro",
+  "tags": ["astro", "portfolio", "blog", "tailwind"],
+  "features": ["mdx", "rss", "sitemap", "pagefind-search", "tailwind", "pinpoints"],
+  "previewUrl": "https://placeholder.caddi.build/templates/astro-portfolio-cactus.png",
+  "githubRepo": "caddi-build/astro-portfolio-cactus"
+}
